@@ -50,13 +50,17 @@ To build an Android app that retrieves data in JSON format from a web API, displ
     <th>Fetch Details:</th>
   </tr>
   <tr>
-    <td><img width="360" height="800" alt="image" src="https://github.com/user-attachments/assets/469d3f3e-4070-43ce-8882-f56d32d6b835" />
+    <td><img width="125" height="274" alt="image" src="https://github.com/user-attachments/assets/bdc70c6b-34c3-4886-b834-2fe03c69d42b" />
+
 </td>
-    <td><img width="360" height="800" alt="image" src="https://github.com/user-attachments/assets/a603edf9-b1a1-4649-b2fd-340bb74d6d81" />
+    <td><img width="117" height="275" alt="image" src="https://github.com/user-attachments/assets/e2787570-0973-41fc-a6a6-d83263d2e514" />
+
 </td>
-    <td><img width="360" height="800" alt="image" src="https://github.com/user-attachments/assets/91e639e4-b839-4060-9ce8-86e530812200" />
+    <td><img width="125" height="271" alt="image" src="https://github.com/user-attachments/assets/eba817fb-556c-4d5d-b614-493a9e098038" />
+
 </td>
-    <td><img width="360" height="800" alt="image" src="https://github.com/user-attachments/assets/e0119dbc-4a6b-4a9a-b8b0-704e1258e240" />
+    <td><img width="124" height="274" alt="image" src="https://github.com/user-attachments/assets/479e1bcb-88dc-430c-a201-0a1fd4eb56d6" />
+
 </td>
   </tr>
 </table>
